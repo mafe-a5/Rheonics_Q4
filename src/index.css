@@ -1,0 +1,23 @@
+:root {
+  --rheonics-blue: rgb(0, 112, 192);
+}
+
+.btn-outline-dark {
+  color: var(--rheonics-blue) !important;
+  border-color: var(--rheonics-blue) !important;
+}
+
+.btn-outline-dark:hover {
+  background-color: var(--rheonics-blue) !important;
+  color: #fff !important;
+}
+
+/* modo oscuro */
+.btn-info {
+  background-color: var(--rheonics-blue) !important;
+  border-color: var(--rheonics-blue) !important;
+}
+
+.text-primary {
+  color: var(--rheonics-blue) !important;
+}
